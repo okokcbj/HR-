@@ -1,0 +1,5 @@
+{
+  "name": "HR 抽籤與分組工具",
+  "description": "HR 專用的抽籤與自動分組工具，支援 CSV 上傳與名單管理。",
+  "requestFramePermissions": []
+}
